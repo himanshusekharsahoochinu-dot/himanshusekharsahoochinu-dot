@@ -37,7 +37,7 @@
 
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Devidutta3" />
+
 </p>
 
 ## 📜 License & Attribution
